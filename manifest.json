@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "Instagram Story Uploader",
-  "version": "1.0.1",
+  "name": "Story Upload Tool for Instagram",
+  "version": "1.0.2",
   "description": "Preview and share an original MP4 to your Instagram Story. No watermark or local video conversion.",
   "permissions": ["activeTab", "scripting"],
-  "action": {"default_title":"Open Instagram Story Uploader"},
+  "action": {"default_title":"Open Story Upload Tool for Instagram"},
   "background": {"service_worker":"worker.js"}
 }
