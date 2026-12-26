@@ -1,6 +1,6 @@
 (() => {
-  if (location.origin !== 'https://www.instagram.com' || globalThis.storyDrop?.isConnected) return;
-  const host = globalThis.storyDrop = document.createElement('div');
+  if (location.origin !== 'https://www.instagram.com' || globalThis.instagramStoryUploader?.isConnected) return;
+  const host = globalThis.instagramStoryUploader = document.createElement('div');
   document.documentElement.append(host);
   const root = host.attachShadow({mode:'closed'});
   root.innerHTML = `<style>
@@ -21,8 +21,8 @@
   p{color:#c7c9d1;font-size:13px;margin:12px 0;overflow-wrap:anywhere}
   #info{color:#c2f79a;font-variant-numeric:tabular-nums}
   </style>
-  <dialog aria-label="StoryDrop">
-  <header>StoryDrop<button id="close" aria-label="Close">×</button></header>
+  <dialog aria-label="Instagram Story Uploader">
+  <header>Instagram Story Uploader<button id="close" aria-label="Close">×</button></header>
   <input type="file" hidden accept=".mp4,video/mp4">
   <section><button id="pick">Choose a video<span>MP4 · Up to 60 seconds</span></button>
   <video hidden controls playsinline preload="auto"></video></section>
@@ -67,7 +67,7 @@
       el('#info').textContent = file.name+' · '+w+' × '+h+' · '+d.toFixed(2)+' s';
       video.hidden = el('footer').hidden = false;
       share.disabled = !account || !cookie('csrftoken');
-      status(share.disabled ? 'Sign in to Instagram, reload, then reopen StoryDrop.' :
+      status(share.disabled ? 'Sign in to Instagram, reload, then reopen Instagram Story Uploader.' :
         'Shares to the current Instagram account’s usual Story audience. Original video, no watermark.');
     } catch(e) {
       status(e.message); input.value = ''; el('#pick').hidden = false;

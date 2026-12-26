@@ -1,6 +1,6 @@
-# StoryDrop for Instagram
+# Instagram Story Uploader
 
-Upload an MP4 to your Instagram Story from a Chromium browser. StoryDrop previews the clip locally and sends the original file without adding a watermark or re-encoding the video. Instagram may compress it after upload.
+Upload an MP4 to your Instagram Story from a Chromium browser. Instagram Story Uploader previews the clip locally and sends the original file without adding a watermark or re-encoding the video. Instagram may compress it after upload.
 
 ## Install
 
@@ -11,7 +11,7 @@ Upload an MP4 to your Instagram Story from a Chromium browser. StoryDrop preview
 ## Share a story
 
 1. Sign in to [Instagram](https://www.instagram.com/) and verify the active account.
-2. Open **StoryDrop** from the browser's Extensions menu.
+2. Open **Instagram Story Uploader** from the browser's Extensions menu.
 3. Select a playable MP4 up to 60 seconds and review the local preview.
 4. Click **Share to your story** and keep the tab open until Instagram responds.
 
@@ -19,6 +19,6 @@ The post uses your account's usual Story audience. If Instagram does not confirm
 
 ## How it works
 
-StoryDrop runs when you click its toolbar button. It uses your existing Instagram session and sends the MP4 and a first-frame JPEG cover directly to Instagram when you click Share. It does not store login details or send analytics.
+Instagram Story Uploader runs when you click its toolbar button. It uses your existing Instagram session and sends the MP4 and a first-frame JPEG cover directly to Instagram when you click Share. It does not store login details or send analytics.
 
-StoryDrop uses Instagram's unofficial upload interface. Instagram can change or restrict that interface.
+Instagram Story Uploader uses Instagram's unofficial upload interface. Instagram can change or restrict that interface.

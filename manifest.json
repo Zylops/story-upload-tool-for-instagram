@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "StoryDrop for Instagram",
-  "version": "1.0.0",
+  "name": "Instagram Story Uploader",
+  "version": "1.0.1",
   "description": "Preview and share an original MP4 to your Instagram Story. No watermark or local video conversion.",
   "permissions": ["activeTab", "scripting"],
-  "action": {"default_title":"Open StoryDrop on Instagram"},
+  "action": {"default_title":"Open Instagram Story Uploader"},
   "background": {"service_worker":"worker.js"}
 }
